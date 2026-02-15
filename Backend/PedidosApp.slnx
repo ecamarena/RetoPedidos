@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PedidosApp.API/PedidosApp.API.csproj" />
+  <Project Path="PedidosApp.Application/PedidosApp.Application.csproj" />
+  <Project Path="PedidosApp.Domain/PedidosApp.Domain.csproj" />
+  <Project Path="PedidosApp.Infrastructure/PedidosApp.Infrastructure.csproj" />
+</Solution>

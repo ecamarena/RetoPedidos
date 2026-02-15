@@ -1,0 +1,27 @@
+# === Backend (.NET) ===
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+*.user
+*.suo
+**/Properties/launchSettings.json
+Backend/bin/
+Backend/obj/
+
+# === Frontend (React) ===
+node_modules/
+Front/node_modules/
+Front/build/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+
+# === General ===
+.DS_Store
+.idea/

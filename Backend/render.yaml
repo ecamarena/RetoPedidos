@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: pedidos-app-api
+    runtime: docker
+    dockerContext: .
+    dockerfilePath: Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ConnectionStrings__DefaultConnection
+        sync: false
+      - key: Jwt__Key
+        sync: false
+      - key: Jwt__Issuer
+        value: PedidosApp
+      - key: Jwt__Audience
+        value: PedidosAppUser
